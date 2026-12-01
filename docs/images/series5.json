@@ -1,0 +1,42 @@
+{
+  "onnx": [
+    {
+      "wall_s": 0.6720000000059372,
+      "median_ms": 0.04675,
+      "correct": 24,
+      "count": 24
+    },
+    {
+      "wall_s": 0.6720000000059372,
+      "median_ms": 0.04245,
+      "correct": 24,
+      "count": 24
+    },
+    {
+      "wall_s": 0.7339999999967404,
+      "median_ms": 0.1323,
+      "correct": 24,
+      "count": 24
+    }
+  ],
+  "mlnet": [
+    {
+      "wall_s": 1.0,
+      "median_ms": 0.082,
+      "correct": 24,
+      "count": 24
+    },
+    {
+      "wall_s": 0.6560000000026776,
+      "median_ms": 0.11445,
+      "correct": 24,
+      "count": 24
+    },
+    {
+      "wall_s": 0.6569999999919673,
+      "median_ms": 0.08855,
+      "correct": 24,
+      "count": 24
+    }
+  ]
+}
